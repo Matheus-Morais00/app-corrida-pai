@@ -39,7 +39,7 @@ class CorridaCheckApp extends StatelessWidget {
           foregroundColor: textPrimary,
           elevation: 0,
         ),
-        cardTheme: CardThemeData(
+        cardTheme: CardTheme(
           color: surface,
           elevation: 0,
           shape: RoundedRectangleBorder(
