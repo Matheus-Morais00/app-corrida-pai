@@ -131,7 +131,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
                           _kv('distância', _km(a.totalDistanceKm)),
                           _kv('combustível', _money(a.fuelCost)),
                           _kv('lucro', _money(a.profitAfterFuel)),
-                          _kv('R$/km', a.profitPerKm == null ? '—' : _money(a.profitPerKm)),
+                          _kv('R\$/km', a.profitPerKm == null ? '—' : _money(a.profitPerKm)),
                         ],
                       ),
                       if (a.isPartial)

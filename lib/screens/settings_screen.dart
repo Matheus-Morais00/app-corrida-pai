@@ -74,7 +74,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             const SizedBox(height: 12),
             _numField(
               controller: _gas,
-              label: 'preço da gasolina (R$/L)',
+              label: 'preço da gasolina (R\$/L)',
               hint: 'ex: 6.29',
               validator: (v) {
                 final n = _parseDouble(v ?? '');
@@ -105,7 +105,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             const SizedBox(height: 12),
             _numField(
               controller: _minKm,
-              label: 'lucro mínimo por km (R$)',
+              label: 'lucro mínimo por km (R\$)',
               hint: 'ex: 1.50',
               validator: (v) {
                 final n = _parseDouble(v ?? '');
@@ -116,7 +116,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             const SizedBox(height: 12),
             _numField(
               controller: _minHour,
-              label: 'lucro mínimo por hora (R$)',
+              label: 'lucro mínimo por hora (R\$)',
               hint: 'ex: 25.00',
               validator: (v) {
                 final n = _parseDouble(v ?? '');
